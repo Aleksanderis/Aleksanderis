@@ -11,4 +11,4 @@ Software engineer. I build the tools I wish I had.
 
 Off the keyboard: basketball, the gym, home automation with Home Assistant, and a 3D printer.
 
-[LinkedIn](https://www.linkedin.com/in/aleksandrastabler) · [Buy me a coffee](https://buymeacoffee.com/aleksanderis)
+[LinkedIn](https://www.linkedin.com/in/aleksandrastabler)
