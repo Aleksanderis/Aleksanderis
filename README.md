@@ -1,6 +1,6 @@
 ### Hi, I'm Aleksandras 👋
 
-Software engineer, mostly on the Microsoft stack. I build the tools I wish I had.
+Software engineer. I build the tools I wish I had.
 
 | Project | What it is |
 |---|---|
